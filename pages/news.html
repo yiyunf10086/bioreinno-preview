@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻中心 | 佰睿壹生物 Bioreinnovation</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- 导航栏复用 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <span class="logo-text">佰睿壹生物</span>
+                    <span class="logo-text-en">BIO-REINNOVATION</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    
+<li><a href="../index.html" data-zh="首页" data-en="Home">首页</a></li>
+<li><a href="about.html" data-zh="关于我们" data-en="About">关于我们</a></li>
+<li><a href="technology.html" data-zh="技术平台" data-en="Technology">技术平台</a></li>
+<li><a href="pipeline.html" data-zh="产品管线" data-en="Pipeline">产品管线</a></li>
+<li><a href="news.html" data-zh="新闻中心" data-en="News">新闻中心</a></li>
+<li><a href="contact.html" class="contact-btn" data-zh="联系我们" data-en="Contact">联系我们</a></li>
+
+                </ul>
+                <div class="language-switch">
+                    <button class="lang-btn" data-lang="zh">中文</button>
+                    <span class="divider">/</span>
+                    <button class="lang-btn active" data-lang="en">ENG</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="news-main" style="background: var(--bg-light); min-height: 100vh; padding-bottom: 80px;">
+        <!-- 迷你顶栏 (Mini-Hero) -->
+        <section class="subpage-hero">
+            <div class="container">
+                <h1 class="section-title bilingual" style="margin-bottom: 16px;">
+                    <span class="zh">新闻中心</span>
+                    <span class="en">News Center</span>
+                </h1>
+                <p class="bilingual" style="font-size: 1.15rem; color: var(--text-muted); max-width: 600px; margin: 0 auto;">
+                    <span class="zh">了解佰睿壹生物的最新研发进展、合作动态与公司新闻。</span>
+                    <span class="en">Discover the latest R&D progress, partnerships, and company news of Bio-reinnovation.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="container news-section" style="max-width: 1200px; margin: 0 auto;">
+            <!-- 新闻分类导航栏 -->
+<div class="news-filter-wrapper">
+
+    <div class="news-filter-bar">
+
+        <!-- 全部新闻 -->
+        <button type="button"
+                class="news-filter-btn active"
+                data-filter="all"
+                aria-pressed="true">
+            <span class="bilingual">
+                <span class="zh">全部新闻</span>
+                <span class="en">All News</span>
+            </span>
+        </button>
+
+        <!-- 企业动态 -->
+        <button type="button"
+                class="news-filter-btn"
+                data-filter="company"
+                aria-pressed="false">
+            <span class="bilingual">
+                <span class="zh">企业动态</span>
+                <span class="en">Company News</span>
+            </span>
+        </button>
+
+        <!-- 学术会议 -->
+        <button type="button"
+                class="news-filter-btn"
+                data-filter="conference"
+                aria-pressed="false">
+            <span class="bilingual">
+                <span class="zh">学术会议</span>
+                <span class="en">Conferences</span>
+            </span>
+        </button>
+
+        <!-- 合作交流 -->
+        <button type="button"
+                class="news-filter-btn"
+                data-filter="cooperation"
+                aria-pressed="false">
+            <span class="bilingual">
+                <span class="zh">合作交流</span>
+                <span class="en">Partnerships</span>
+            </span>
+        </button>
+
+        <!-- 知识产权 -->
+        <a href="#publications"
+           class="news-filter-btn">
+            <span class="bilingual">
+                <span class="zh">知识产权</span>
+                <span class="en">Intellectual Property</span>
+            </span>
+        </a>
+
+    </div>
+
+</div>
+            <h2 class="section-title bilingual" style="margin-top:40px;">
+                <span class="zh">佰睿壹新闻</span>
+                <span class="en">Bio-Reinno News</span>
+            </h2>
+            <div class="news-grid news-layout">
+                <div class="news-card" data-category="conference" onclick="window.location.href='news-detail-20261013.html'">
+                    <img src="../images/news_20261013_02.jpg" alt="新闻20261013" class="news-image">
+                    <div class="news-content">
+                        <div class="news-date bilingual">
+                            <span class="zh">2026年10月13日</span>
+                            <span class="en">October 13, 2026</span>
+                        </div>
+                        <div class="news-title bilingual">
+                            <span class="zh">佰睿壹生物作为官方合作伙伴亮相第17届 World ADC 大会，全方位展示 DAR1 ADC/AXC 与双载荷 ADC 平台及管线突破</span>
+                            <span class="en">Bio-reinnovation Participates in 17th World ADC San Diego as Official Partner, Showcasing Breakthroughs in DAR1 ADC/AXC and Dual-Payload ADC Platforms and Pipeline</span>
+                        </div>
+                        <div class="news-summary bilingual">
+                            <span class="zh">10月13日，佰睿壹生物作为官方合作伙伴受邀出席第17届 World ADC San Diego 大会。CEO Dr. Lili Wu 在发现化学专场发表主题演讲并参与圆桌论坛，系统展示了 MCLICK™、HILT™、UDAC™ 及 DPAC™ 四大核心平台在超低 DAR1 ADC/AXC 与双载荷 ADC 领域的突破，并披露了公司最新融资与管线进展...</span>
+                            <span class="en">On October 13th, Bio-reinnovation participated in the 17th Annual World ADC San Diego as an Official Partner. CEO Dr. Lili Wu delivered a keynote presentation and joined the Summary Panel Discussion, showcasing breakthroughs across the MCLICK™, HILT™, UDAC™, and DPAC™ platforms in DAR1 ADC/AXC and Dual-Payload ADCs alongside corporate and pipeline milestones...</span>
+                        </div>
+                        <div class="news-read-more bilingual">
+                            <span class="zh">阅读更多</span>
+                            <span class="en">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="news-card" data-category="conference" onclick="window.location.href='news-detail-20251105.html'">
+                    <img src="../images/news_20251105_01.jpg" alt="新闻20251105" class="news-image">
+                    <div class="news-content">
+                        <div class="news-date bilingual">
+                            <span class="zh">2025年11月5日</span>
+                            <span class="en">November 5, 2025</span>
+                        </div>
+                        <div class="news-title bilingual">
+                            <span class="zh">佰睿壹生物亮相第16届World ADC大会，MCLICK™平台突破定点偶联技术瓶颈</span>
+                            <span class="en">BioReinno Unveils MCLICK™ Platform at 16th World ADC Conference, Breaking
+                                Through Site-Specific Conjugation Bottlenecks</span>
+                        </div>
+                        <div class="news-summary bilingual">
+                            <span class="zh">11月5日，佰睿壹生物CSO吉傲博士参加第16届 World ADC SAN DIEGO 大会，发表了题为《Versatile Conjugation
+                                Platform:
+                                MCLICK》的主题演讲。吉傲博士向全球业界详尽展示了公司自主研发的MCLICK™平台，这是一种不仅具备高度定点特异性，更兼顾成本效益与开发灵活性的通用型偶联技术。<br><br></span>
+                            <span class="en">On November 5th, Dr. Ao Ji, CSO of BioReinno, participated in the 16th
+                                World ADC SAN DIEGO Conference and delivered a keynote speech titled “Versatile
+                                Conjugation Platform: MCLICK.” Dr. Ji intruduced the company's independently developed
+                                MCLICK™ platform to the global industry. This is a versatile conjugation technology that
+                                not only offers high site-specificity but also balances cost-effectiveness and
+                                development flexibility.<br><br></span>
+                        </div>
+                        <div class="news-read-more bilingual">
+                            <span class="zh">阅读更多</span>
+                            <span class="en">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="news-card" data-category="cooperation" onclick="window.location.href='news-detail-20250424.html'">
+                    <img src="../images/news1-xdc.png" alt="新闻20250424" class="news-image">
+                    <div class="news-content">
+                        <div class="news-date bilingual">
+                            <span class="zh">2025年4月24日</span>
+                            <span class="en">April 24, 2025</span>
+                        </div>
+                        <div class="news-title bilingual">
+                            <span class="zh">药明合联与苏州佰睿壹达成战略技术合作，共同赋能下一代ADC创新研发</span>
+                            <span class="en">Global Strategic Technology Collaboration with WUXI XDC</span>
+                        </div>
+                        <div class="news-summary bilingual">
+                            <span
+                                class="zh">全球领先的生物偶联药物CRDMO药明合联与专注于化学定点偶联技术创新的佰睿壹生物达成战略技术合作，共同加速下一代抗体偶联药物的开发进程...</span>
+                            <span class="en">Leading bioconjugate drug CRDMO WuXi XDC and Bio-Reinnovation, focused on
+                                chemical site-specific conjugation technology innovation, reach strategic technology
+                                collaboration...</span>
+                        </div>
+                        <div class="news-read-more bilingual">
+                            <span class="zh">阅读更多</span>
+                            <span class="en">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="news-card" data-category="company" onclick="window.location.href='news-detail-20240315.html'">
+                    <img src="../images/news2-xdc.png" alt="新闻20240315" class="news-image">
+                    <div class="news-content">
+                        <div class="news-date bilingual">
+                            <span class="zh">2024年3月15日</span>
+                            <span class="en">March 15, 2024</span>
+                        </div>
+                        <div class="news-title bilingual">
+                            <span class="zh">佰睿壹生物在World ADC会议上发布最新偶联技术壁报</span>
+                            <span class="en">Bio-Reinno Presents Latest Conjugation Technology Poster at World ADC
+                                Conference</span>
+                        </div>
+                        <div class="news-summary bilingual">
+                            <span class="zh">佰睿壹生物在美国旧金山举办的World
+                                ADC会议上，发布了公司最新的ADC偶联技术壁报，展示了MCLICK平台在多载荷ADC制备和工艺优化方面的最新进展...</span>
+                            <span class="en">Bio-Reinno presented the company's latest ADC conjugation technology poster
+                                at the World ADC Conference in San Francisco, showcasing MCLICK platform's latest
+                                progress in multi-payload ADC preparation and process optimization...</span>
+                        </div>
+                        <div class="news-read-more bilingual">
+                            <span class="zh">阅读更多</span>
+                            <span class="en">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="publications" style="max-width:1200px;margin:60px auto 0 auto;padding:0 36px;">
+            <h2 class="section-title bilingual" style="margin-top:0;">
+                <span class="zh">佰睿壹出版物及IP</span>
+                <span class="en">Bio-Reinno Publications &amp; IP</span>
+            </h2>
+        </div>
+        <section class="news-feature-section glass-panel"
+            style="max-width:1200px;margin:0 auto 40px auto;padding:48px 36px 36px 36px;border-radius:16px;">
+            <div class="news-feature-section-flex" style="display:flex;align-items:center;gap:40px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid rgba(42,125,184,0.12);margin-bottom:36px;">
+                <div class="news-feature-image"
+                    style="flex:1;max-width:400px;width:100%;display:flex;justify-content:center;">
+                    <img src="../images/bioreinnoIP_01.jpg" alt="出版物金字塔" class="zoomable-image"
+                        style="width:100%;max-width:400px;height:auto;object-fit:contain;background:#fff;display:block;cursor:pointer;transition:transform 0.3s ease;border-radius:8px;">
+                </div>
+                <!-- 中间：知识产权介绍 -->
+<div class="news-feature-content">
+
+    <div class="news-title bilingual">
+        <span class="zh">全球知识产权布局</span>
+        <span class="en">Global IP Strategy</span>
+    </div>
+
+    <div class="news-summary bilingual">
+        <span class="zh">
+            佰睿壹生物构建了覆盖底层定点偶联化学、
+            亲水性连接子-载荷、双载荷协同组合及核心候选分子的
+            系统性全球专利保护网。
+        </span>
+
+        <span class="en">
+            Bio-Reinnovation has established a global patent
+            portfolio covering site-specific conjugation chemistry,
+            hydrophilic linker-payloads, dual-payload combinations
+            and key drug candidates.
+        </span>
+    </div>
+
+    <div class="ip-description bilingual">
+        <span class="zh">
+            未来12个月，计划进一步拓展双载荷及多载荷ADC相关专利布局。
+        </span>
+
+        <span class="en">
+            Additional patent filings for dual-payload and
+            multi-payload ADCs are planned over the next 12 months.
+        </span>
+    </div>
+
+</div>
+
+<!-- 右侧：专利数量展示 -->
+<div class="ip-stat-card">
+
+    <div class="ip-stat-number">7</div>
+
+    <div class="ip-stat-label bilingual">
+        <span class="zh">项PCT专利申请</span>
+        <span class="en">PCT Applications Filed</span>
+    </div>
+
+</div>
+
+</div>
+
+            <!-- 学术壁报列表 (Scientific Posters) -->
+            <div>
+                <div class="bilingual" style="font-size: 1.25rem; font-weight: 700; color: #243746; margin-bottom: 20px;">
+                    <span class="zh">学术壁报与会议发表</span>
+                    <span class="en">Scientific Posters &amp; Presentations</span>
+                </div>
+
+                <!-- Poster 1: WADC 2026 Poster #78 -->
+                <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid rgba(42, 125, 184, 0.15); border-radius: 14px; padding: 28px 32px; box-shadow: 0 4px 20px rgba(42, 125, 184, 0.04); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;">
+                    <div style="flex: 1 1 560px;">
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px;">
+                            <span style="background: rgba(42, 125, 184, 0.1); color: var(--primary-color); font-size: 0.85rem; font-weight: 600; padding: 4px 12px; border-radius: 20px;">17th World ADC San Diego 2026</span>
+                            <span style="background: rgba(245, 166, 35, 0.12); color: #d98200; font-size: 0.85rem; font-weight: 600; padding: 4px 12px; border-radius: 20px;">Poster #78</span>
+                            <span style="color: #6b7c93; font-size: 0.9rem;">2026.10.14</span>
+                        </div>
+                        <div class="bilingual poster-title">
+
+    <span class="zh">
+        靶向 CDH17 的双载荷 ADC 候选药物 BRYP1001 临床前研究
+
+        <span class="poster-subtitle">
+            CDH17-Targeting Dual-Payload ADC with Superior Preclinical Efficacy and Favorable Safety Profile
+        </span>
+    </span>
+
+    <span class="en">
+        CDH17-Targeting Dual-Payload ADC with Superior Preclinical Efficacy and Favorable Safety Profile (Lead Candidate: BRYP1001)
+    </span>
+
+</div>
+                        <div class="bilingual" style="font-size: 0.98rem; color: #4a5a6a; line-height: 1.7;">
+                            <span class="zh"><b>核心亮点：</b>依托公司自主研发的 MCLICK™ 与 HILT™ 平台构建的靶向 CDH17 新型双载荷 ADC（拓扑异构酶 I 抑制剂 + 微管抑制剂），通过互补协同机制克服肿瘤异质性与单载荷 ADC 耐药；在结直肠癌（CRC）、胰腺癌（PA）及胃癌（GC）等多种 CDX/PDX 模型中展现优于单载荷 ADC 的广谱抗肿瘤活性；目前已建立稳健可放大的生产工艺与优异的制剂稳定性，并在非人灵长类（NHP）研究中展现出良好的药代动力学特征与极具潜力的治疗窗。</span>
+                            <span class="en"><b>Key Highlights:</b> Engineered via Bio-reinnovation's proprietary MCLICK™ and HILT™ platforms, this novel CDH17-targeting dual-payload ADC (Topoisomerase I inhibitor + Microtubule inhibitor) leverages complementary MOAs to combat tumor heterogeneity and overcome mono-payload ADC resistance; demonstrates potent, broad-spectrum efficacy superior to mono-payload ADCs across CRC, PA, and GC CDX/PDX models, supported by a robust, scalable manufacturing process, excellent formulation stability, and a favorable NHP PK/safety profile with a promising therapeutic window.</span>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 auto;">
+                        <a href="mailto:info@bioreainn.com?subject=Request%20for%20World%20ADC%202026%20Poster%20%2378%20(BRYP1001)&body=Hello%20Bio-reinnovation%20Team%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20Poster%20%2378%20(CDH17-Targeting%20Dual-Payload%20ADC%20with%20Superior%20Preclinical%20Efficacy%20and%20Favorable%20Safety%20Profile)%20presented%20at%20World%20ADC%20San%20Diego%202026.%0A%0AName%3A%20%0ACompany%2FInstitution%3A%20%0ATitle%3A%20" style="display: inline-flex; align-items: center; gap: 8px; background: var(--primary-color); color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 25px; font-weight: 600; font-size: 0.95rem; box-shadow: 0 4px 14px rgba(42, 125, 184, 0.25); transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 20px rgba(42, 125, 184, 0.35)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 14px rgba(42, 125, 184, 0.25)';">
+                            <i class="fas fa-envelope-open-text"></i>
+                            <span class="bilingual">
+                                <span class="zh">索取完整壁报 PDF</span>
+                                <span class="en">Request Full Poster</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

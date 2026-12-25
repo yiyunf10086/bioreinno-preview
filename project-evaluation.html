@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>佰睿壹生物 | Bioreinnovation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 引入字体图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- 引入AOS动画库 -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="/">
+                    <span class="logo-text">佰睿壹生物</span>
+                    <span class="logo-text-en">BIO-REINNOVATION</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="/#home" data-zh="首页" data-en="Home">首页</a></li>
+                    <li><a href="/#about" data-zh="关于我们" data-en="About">关于我们</a></li>
+                    <li><a href="/#technology" data-zh="技术平台" data-en="Technology">技术平台</a></li>
+                    <li><a href="/#pipeline" data-zh="产品管线" data-en="Pipeline">产品管线</a></li>
+                    <li><a href="/#news" data-zh="新闻中心" data-en="News">新闻中心</a></li>
+                    <li><a href="#contact" class="contact-btn" data-zh="联系我们" data-en="Contact">联系我们</a></li>
+                </ul>
+                <!-- 语言切换按钮 -->
+                <div class="language-switch">
+                    <button class="lang-btn" data-lang="zh">中文</button>
+                    <span class="divider">/</span>
+                    <button class="lang-btn active" data-lang="en">ENG</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+<!-- Project Evaluation Page -->
+<main class="project-evaluation-page">
+
+    <section class="evaluation-page-header">
+        <div class="evaluation-page-container">
+            <span class="evaluation-eyebrow">PROJECT EVALUATION</span>
+
+            <h1 class="bilingual">
+                <span class="zh">项目评估与技术需求</span>
+                <span class="en">Project Evaluation</span>
+            </h1>
+
+            <p class="bilingual">
+                <span class="zh">
+                    请告诉我们您的项目需求，我们的团队将为您提供相应的技术支持。
+                </span>
+                <span class="en">
+                    Tell us about your project. Our team will help identify
+                    the right technical solution.
+                </span>
+            </p>
+        </div>
+    </section>
+
+    <section class="evaluation-form-section">
+        <div class="evaluation-form-container">
+
+            <!-- 表单类型选择 -->
+            <div class="evaluation-form-switch">
+                <button type="button"
+                        class="evaluation-type-btn active"
+                        id="basicFormBtn">
+                    Basic Inquiry
+                    <span class="zh">初级需求咨询</span>
+                </button>
+
+                <button type="button"
+                        class="evaluation-type-btn"
+                        id="advancedFormBtn">
+                    Advanced Technical Evaluation
+                    <span class="zh">高级技术评估</span>
+                </button>
+            </div>
+
+            <!-- 初级表单 -->
+            <div class="evaluation-form-panel" id="basicForm">
+
+                <h2 class="bilingual">
+    <span class="zh">初级需求咨询</span>
+    <span class="en">Basic Inquiry</span>
+</h2>
+                <p class="bilingual">
+                    <span class="zh">填写基本信息，让我们了解您的项目。</span>
+                    <span class="en">Tell us a little about your project.</span>
+                </p>
+
+                <form id="basicInquiryForm">
+    
+
+                    <div class="evaluation-field">
+                        <label class="bilingual">
+    <span class="zh">工作邮箱 *</span>
+    <span class="en">Work Email *</span>
+</label>
+                        <input type="email" name="email"
+                               placeholder="name@company.com" required>
+                    </div>
+
+                    <div class="evaluation-field-row">
+                        <div class="evaluation-field">
+                            <label class="bilingual">
+    <span class="zh">名 *</span>
+    <span class="en">First Name *</span>
+</label>
+                            <input type="text" name="firstName" required>
+                        </div>
+
+                        <div class="evaluation-field">
+                            <label class="bilingual">
+    <span class="zh">姓 *</span>
+    <span class="en">Last Name *</span>
+</label>
+                            <input type="text" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="evaluation-field-row">
+                        <div class="evaluation-field">
+                            <label class="bilingual">
+    <span class="zh">公司 *</span>
+    <span class="en">Company *</span>
+</label>
+                            <input type="text" name="company" required>
+                        </div>
+
+                        <div class="evaluation-field">
+                            <label class="bilingual">
+    <span class="zh">职位</span>
+    <span class="en">Job Title</span>
+</label>
+                            <input type="text" name="jobTitle">
+                        </div>
+                    </div>
+
+                    <div class="evaluation-field">
+                        <label class="bilingual">
+    <span class="zh">国家 / 地区 *</span>
+    <span class="en">Country / Region *</span>
+</label>
+                        <input type="text" name="country" required>
+                    </div>
+
+                    <div class="evaluation-field">
+                        <label class="bilingual">
+    <span class="zh">您希望我们如何支持您的项目？ *</span>
+    <span class="en">How can we support your project? *</span>
+</label>
+                        <textarea
+    name="description"
+    rows="5"
+    data-zh-placeholder="请简要描述您的项目及具体需求..."
+    data-en-placeholder="Please briefly describe your project and requirements..."
+    placeholder="请简要描述您的项目及具体需求..."
+    required
+></textarea>
+                    </div>
+
+                    <label class="evaluation-consent bilingual">
+    <input
+        type="checkbox"
+        name="contact_consent"
+        value="Yes"
+        required
+    >
+
+    <span class="zh">我同意贵公司就此咨询与我联系。</span>
+    <span class="en">I agree to be contacted regarding my inquiry.</span>
+</label>
+                       
+
+                    <button type="submit" class="evaluation-submit bilingual">
+    <span class="zh">提交咨询 →</span>
+    <span class="en">Submit Inquiry →</span>
+</button>
+                       
+                    <p class="evaluation-submit-notice bilingual">
+    <span class="zh">
+        提交后将打开您的邮件客户端，请确认并发送邮件。
+    </span>
+    <span class="en">
+        Your email application will open. Please review and send your inquiry.
+    </span>
+</p>
+
+                </form>
+            </div>
+
+            <!-- 高级表单 -->
+
+<!-- 高级技术评估表单 -->
+<div class="evaluation-form-panel" id="advancedForm" hidden>
+
+    <h2 class="bilingual">
+        <span class="zh">高级技术评估</span>
+        <span class="en">Advanced Technical Evaluation</span>
+    </h2>
+
+    <p class="bilingual">
+        <span class="zh">适用于已有明确 ADC / AXC 技术需求的项目。</span>
+        <span class="en">For ADC / AXC programs with defined technical requirements.</span>
+    </p>
+
+    <form id="advancedInquiryForm">
+
+        <!-- 01 联系信息 -->
+        <h3 class="evaluation-section-title bilingual">
+            <span class="zh">01 联系信息</span>
+            <span class="en">01 Contact Information</span>
+        </h3>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">工作邮箱 *</span>
+                <span class="en">Work Email *</span>
+            </label>
+            <input type="email" name="email"
+                   placeholder="name@company.com" required>
+        </div>
+
+        <div class="evaluation-field-row">
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">名 *</span>
+                    <span class="en">First Name *</span>
+                </label>
+                <input type="text" name="firstName" required>
+            </div>
+
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">姓 *</span>
+                    <span class="en">Last Name *</span>
+                </label>
+                <input type="text" name="lastName" required>
+            </div>
+        </div>
+
+        <div class="evaluation-field-row">
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">公司 *</span>
+                    <span class="en">Company *</span>
+                </label>
+                <input type="text" name="company" required>
+            </div>
+
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">职位</span>
+                    <span class="en">Job Title</span>
+                </label>
+                <input type="text" name="jobTitle">
+            </div>
+        </div>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">国家 / 地区 *</span>
+                <span class="en">Country / Region *</span>
+            </label>
+            <input type="text" name="country" required>
+        </div>
+
+
+        <!-- 02 样品信息 -->
+        <h3 class="evaluation-section-title bilingual">
+            <span class="zh">02 样品信息</span>
+            <span class="en">02 Sample Information</span>
+        </h3>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">样品类型 *</span>
+                <span class="en">Sample Type *</span>
+            </label>
+
+            <select name="sampleType" required>
+                <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                <option value="Antibody" data-zh="抗体" data-en="Antibody">Antibody</option>
+                <option value="ADC" data-zh="ADC" data-en="ADC">ADC</option>
+                <option value="AXC" data-zh="AXC" data-en="AXC">AXC</option>
+                <option value="AOC" data-zh="AOC" data-en="AOC">AOC</option>
+                <option value="Other" data-zh="其他" data-en="Other">Other</option>
+            </select>
+        </div>
+
+        <div class="evaluation-field-row">
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">每个构建体的样品数量 *</span>
+                    <span class="en">Sample Quantity per Construct *</span>
+                </label>
+
+                <select name="sampleQuantity" required>
+                    <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                    <option value="Less than 5 mg" data-zh="少于 5 mg" data-en="Less than 5 mg">Less than 5 mg</option>
+                    <option value="5–10 mg" data-zh="5–10 mg" data-en="5–10 mg">5–10 mg</option>
+                    <option value="10–50 mg" data-zh="10–50 mg" data-en="10–50 mg">10–50 mg</option>
+                    <option value="More than 50 mg" data-zh="超过 50 mg" data-en="More than 50 mg">More than 50 mg</option>
+                    <option value="To be discussed" data-zh="待讨论" data-en="To be discussed">To be discussed</option>
+                </select>
+            </div>
+
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">构建体数量 *</span>
+                    <span class="en">Number of Constructs *</span>
+                </label>
+
+                <select name="constructNumber" required>
+                    <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                    <option value="1" data-zh="1 个" data-en="1">1</option>
+                    <option value="2–3" data-zh="2–3 个" data-en="2–3">2–3</option>
+                    <option value="4–5" data-zh="4–5 个" data-en="4–5">4–5</option>
+                    <option value="More than 5" data-zh="超过 5 个" data-en="More than 5">More than 5</option>
+                    <option value="To be discussed" data-zh="待讨论" data-en="To be discussed">To be discussed</option>
+                </select>
+            </div>
+        </div>
+
+
+        <!-- 03 技术需求 -->
+        <h3 class="evaluation-section-title bilingual">
+            <span class="zh">03 技术需求</span>
+            <span class="en">03 Technical Requirements</span>
+        </h3>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">期望 DAR 范围</span>
+                <span class="en">Preferred DAR Range</span>
+            </label>
+
+            <div class="evaluation-checkbox-group">
+                <label><input type="checkbox" name="darRange" value="DAR 0"> DAR 0</label>
+                <label><input type="checkbox" name="darRange" value="DAR 1"> DAR 1</label>
+                <label><input type="checkbox" name="darRange" value="DAR 2"> DAR 2</label>
+                <label><input type="checkbox" name="darRange" value="DAR 4"> DAR 4</label>
+                <label><input type="checkbox" name="darRange" value="DAR 6"> DAR 6</label>
+                <label><input type="checkbox" name="darRange" value="DAR 8"> DAR 8</label>
+                <label class="bilingual">
+                    <input type="checkbox" name="darRange" value="Flexible">
+                    <span class="zh">灵活</span>
+                    <span class="en">Flexible</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">Payload 类型 / 组合</span>
+                <span class="en">Payload Type / Combination</span>
+            </label>
+            <input type="text" name="payloadType"
+                   data-zh-placeholder="例如：TOP1i + MTA"
+                   data-en-placeholder="e.g. TOP1i + MTA"
+                   placeholder="e.g. TOP1i + MTA">
+        </div>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">偶联需求</span>
+                <span class="en">Conjugation Requirements</span>
+            </label>
+            <textarea name="conjugationRequirements" rows="4"
+                      data-zh-placeholder="请描述您的偶联策略或具体技术需求..."
+                      data-en-placeholder="Please describe your conjugation strategy or technical requirements..."
+                      placeholder="Please describe your conjugation strategy or technical requirements..."></textarea>
+        </div>
+
+
+        <!-- 04 项目进度 -->
+        <h3 class="evaluation-section-title bilingual">
+            <span class="zh">04 项目进度与合作准备</span>
+            <span class="en">04 Project Timeline & Readiness</span>
+        </h3>
+
+        <div class="evaluation-field-row">
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">项目时间计划 *</span>
+                    <span class="en">Timeline *</span>
+                </label>
+
+                <select name="timeline" required>
+                    <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                    <option value="Within 1 month" data-zh="1 个月内" data-en="Within 1 month">Within 1 month</option>
+                    <option value="1–3 months" data-zh="1–3 个月" data-en="1–3 months">1–3 months</option>
+                    <option value="3–6 months" data-zh="3–6 个月" data-en="3–6 months">3–6 months</option>
+                    <option value="More than 6 months" data-zh="6 个月以上" data-en="More than 6 months">More than 6 months</option>
+                    <option value="Flexible" data-zh="灵活安排" data-en="Flexible">Flexible</option>
+                </select>
+            </div>
+
+            <div class="evaluation-field">
+                <label class="bilingual">
+                    <span class="zh">NDA 准备情况</span>
+                    <span class="en">NDA Readiness</span>
+                </label>
+
+                <select name="ndaReadiness">
+                    <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                    <option value="Ready to sign" data-zh="准备签署" data-en="Ready to sign">Ready to sign</option>
+                    <option value="NDA already in place" data-zh="已签署 NDA" data-en="NDA already in place">NDA already in place</option>
+                    <option value="Need to discuss" data-zh="需要进一步讨论" data-en="Need to discuss">Need to discuss</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">样品转移情况</span>
+                <span class="en">Material Transfer</span>
+            </label>
+
+            <select name="materialTransfer">
+                <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                <option value="Ready for shipment" data-zh="已准备好寄送" data-en="Ready for shipment">Ready for shipment</option>
+                <option value="Under preparation" data-zh="准备中" data-en="Under preparation">Under preparation</option>
+                <option value="Not yet available" data-zh="暂不可提供" data-en="Not yet available">Not yet available</option>
+                <option value="Need to discuss" data-zh="需要进一步讨论" data-en="Need to discuss">Need to discuss</option>
+            </select>
+        </div>
+
+
+        <!-- 05 其他信息 -->
+        <h3 class="evaluation-section-title bilingual">
+            <span class="zh">05 其他信息</span>
+            <span class="en">05 Additional Information</span>
+        </h3>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">您是如何了解到我们的？</span>
+                <span class="en">How did you hear about us?</span>
+            </label>
+
+            <select name="source">
+                <option value="" data-zh="请选择" data-en="Please select">Please select</option>
+                <option value="LinkedIn" data-zh="LinkedIn" data-en="LinkedIn">LinkedIn</option>
+                <option value="Conference / Exhibition" data-zh="会议 / 展览" data-en="Conference / Exhibition">Conference / Exhibition</option>
+                <option value="Colleague / Referral" data-zh="同事 / 推荐" data-en="Colleague / Referral">Colleague / Referral</option>
+                <option value="Company Website" data-zh="公司官网" data-en="Company Website">Company Website</option>
+                <option value="Other" data-zh="其他" data-en="Other">Other</option>
+            </select>
+        </div>
+
+        <div class="evaluation-field">
+            <label class="bilingual">
+                <span class="zh">其他补充信息</span>
+                <span class="en">Anything Else?</span>
+            </label>
+            <textarea name="additionalInfo" rows="4"
+                      data-zh-placeholder="其他信息或问题..."
+                      data-en-placeholder="Additional information or questions..."
+                      placeholder="Additional information or questions..."></textarea>
+        </div>
+
+
+        <!-- 联系授权 -->
+        <label class="evaluation-consent bilingual">
+            <input type="checkbox"
+                   name="contact_consent"
+                   value="Yes"
+                   required>
+            <span class="zh">我同意贵公司就本次咨询与我联系。</span>
+            <span class="en">I agree to be contacted regarding my inquiry.</span>
+        </label>
+
+
+        <!-- 提交 -->
+        <button type="submit" class="evaluation-submit bilingual">
+            <span class="zh">提交技术评估 →</span>
+            <span class="en">Submit Technical Evaluation →</span>
+        </button>
+
+        <p class="evaluation-submit-notice bilingual">
+            <span class="zh">提交后请选择邮件客户端发送需求。</span>
+            <span class="en">Please choose your email application after submission.</span>
+        </p>
+
+    </form>
+
+    <!-- 返回初级表单 -->
+    <button type="button"
+            class="evaluation-submit bilingual"
+            id="backToBasicBtn"
+            style="margin-top:20px;">
+        <span class="zh">← 返回初级需求咨询</span>
+        <span class="en">← Back to Basic Inquiry</span>
+    </button>
+
+</div>
+
+
+
+        </div>
+    </section>
+
+</main>
+
+    <!-- 页脚 -->
+    <button id="backToTopBtn" class="back-to-top-btn bilingual">
+        <span class="zh">顶部</span>
+        <span class="en">Top</span>
+    </button>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 class="bilingual">
+                        <span class="zh">佰睿壹生物</span>
+                        <span class="en">Bio-reinnovation</span>
+                    </h3>
+                    <p class="bilingual">
+                        <span class="zh">地址：苏州市高新区长亭路8号2幢304</span>
+                        <span class="en">Address: Room 304, Building 2, No.8 Changting Road, Suzhou High-tech Zone</span>
+                    </p>
+                    <p>Email: info@bioreainn.com</p>
+                    <p style="margin-top:16px;">
+                        <a href="https://www.linkedin.com/company/bio-reinnovation/" target="_blank" rel="noopener noreferrer" style="color:#ccc;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:all 0.3s ease;" onmouseover="this.style.color='#0077b5';this.querySelector('i').style.transform='scale(1.1)';" onmouseout="this.style.color='#ccc';this.querySelector('i').style.transform='scale(1)';">
+                            <i class="fab fa-linkedin" style="font-size:1.5rem;color:#0077b5;transition:transform 0.3s ease;"></i>
+                            <span class="bilingual">
+                                <span class="zh">LinkedIn</span>
+                                <span class="en">LinkedIn</span>
+                            </span>
+                        </a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="bilingual">
+                    <span class="zh">© 2026 佰睿壹生物. 保留所有权利.</span>
+                    <span class="en">© 2026 Bio-reinnovation. All rights reserved.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      if (window.AOS) {
+    AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100,
+        easing: 'ease-out-cubic'
+    });
+} else {
+    console.warn('AOS animation library failed to load.');
+}
+    </script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html> 
