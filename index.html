@@ -56,208 +56,498 @@
                     
 <h1 class="bilingual">
     <span class="zh">
-    以<span class="title-gold">创新</span><br>
-    驱动更优 <span class="title-gold">ADC</span>
-</span>
+        让偶联更精准<br>
+        让 ADC 设计更自由
+    </span>
 
     <span class="en">
-    <span class="title-blue">Better </span><span class="title-gold">Innovation</span><br>
-    <span class="title-blue">Better </span><span class="title-gold">ADC</span>
-</span>
+        Precision Conjugation<br>
+        Freedom in ADC Design
+    </span>
 </h1>
 
                     
-                    <p class="description bilingual">
-                        <span class="zh">佰睿壹生物专注于抗体偶联药物（ADC）的底层技术创新和下一代 ADC 药物的研发，致力于为全球患者带来突破性的治疗方案。</span>
-                        <span class="en">Bio-reinnovation focuses on fundamental technological innovation in Antibody-Drug Conjugates (ADC) and the development of next-generation ADC therapeutics, committed to bringing breakthrough treatments to patients worldwide.</span>
-                    </p>
+    <p class="description bilingual">
+
+    <span class="zh">
+    佰睿壹生物（Bio-reinnovation）专注下一代双载荷抗体偶联药物（ADC）开发，以化学定点偶联技术为突破口。自主 MCLICK™ 平台无需酶催化或抗体工程改造，即可实现 DAR 1 至 DAR 8 精准定点偶联与双载荷灵活设计，并布局 HILT™、UDAC™、DPAC™ 平台。
+
+    <br>
+
+    公司正推进多条双载荷 ADC 管线，并已与药明合联（WuXi XDC）就部分 MCLICK™ 技术（涵盖 DAR1、DAR2 和 DAR6）开展全球独家 CRDMO 合作。
+
+    <br>
+
+    更多信息请访问 www.bioreainn.com，或联系 info@bioreainn.com。
+</span>
+    <span class="en">
+        Bio-reinnovation is a biotechnology company focused on developing next-generation dual-payload antibody-drug conjugates (ADCs), with site-specific chemical conjugation as its core breakthrough. Its proprietary MCLICK™ platform enables precise, site-specific conjugation from DAR 1 to DAR 8 and flexible dual-payload design without enzymatic catalysis or antibody engineering, complemented by the HILT™, UDAC™, and DPAC™ platforms.
+        <br>
+        Bio-reinnovation is advancing multiple dual-payload ADC pipelines and has entered into a global exclusive CRDMO collaboration with WuXi XDC covering selected MCLICK™ technologies (DAR1, DAR2, and DAR6). 
+        <br>
+        For more information, please visit www.bioreainn.com or contact info@bioreainn.com.
+    </span>
+    </p>
                     <div class="hero-cta">
-                        <a href="pages/technology.html" class="cta-button" data-zh="了解技术平台" data-en="Explore Platform">Explore Platform</a>
+                    <a href="#technology"
+                       class="cta-button"
+                       data-zh="了解技术平台"
+                       data-en="Explore Platform">Explore Platform</a>
                     </div>
                 </div>
             </div>
             <div class="hero-right" data-aos="fade-left" data-aos-delay="200">
                 <div class="hero-image">
-                    <div class="hero-orbit">
+            <!-- 右上角：DAR 卡片 -->
+<div class="hero-info-card hero-info-card-dar bilingual">
+    <span class="hero-info-label">
+        <span class="zh">精准偶联比</span>
+        <span class="en">PRECISE CONJUGATION</span>
+    </span>
+
+    <strong class="hero-info-value">DAR 1–8</strong>
+
+    <span class="hero-info-detail">
+        <span class="zh">灵活可控设计</span>
+        <span class="en">Flexible Control</span>
+    </span>
+</div>
+
+<!-- 左下角：双载荷卡片 -->
+<div class="hero-info-card hero-info-card-payload bilingual">
+    <span class="hero-info-label">
+        <span class="zh">多机制协同</span>
+        <span class="en">MULTI-MECHANISM SYNERGY</span>
+    </span>
+
+    <strong class="hero-info-value">
+        <span class="zh">双载荷组装</span>
+        <span class="en">Dual-Payload Assembly</span>
+    </strong>
+
+    <span class="hero-info-detail">
+        <span class="zh">精准比例调控</span>
+        <span class="en">Precise Ratio Control</span>
+    </span>
+</div>
+    <div class="hero-orbit">
 
     <svg class="hero-ring"
          viewBox="0 0 400 400"
          aria-hidden="true"
          focusable="false">
 
-        <!-- 外侧虚线轨道 -->
+        <defs>
+            <radialGradient id="antibody-glow">
+    <!-- 白色中心 -->
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+    <stop offset="25%" stop-color="#ffffff" stop-opacity="1" />
+
+    <!-- 淡蓝色晕染 -->
+    <stop offset="50%" stop-color="#d6effa" stop-opacity="0.8" />
+
+    <!-- 向白色过渡 -->
+    <stop offset="70%" stop-color="#ffffff" stop-opacity="1" />
+
+    <!-- 最外缘融入背景，避免出现圆框 -->
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+</radialGradient>
+           
+            <!-- 轨道后半部分 -->
+            <clipPath id="orbit-back-half">
+                <rect x="0" y="0" width="400" height="200" />
+            </clipPath>
+
+            <!-- 轨道前半部分 -->
+            <clipPath id="orbit-front-half">
+                <rect x="0" y="200" width="400" height="200" />
+            </clipPath>
+
+            <!-- 第一条轨道 -->
+            <g id="orbit-one" transform="rotate(-18 200 200)">
+                <animateTransform
+                    attributeName="transform"
+                    type="rotate"
+                    values="-18 200 200; -24 200 200; -18 200 200"
+                    dur="18s"
+                    repeatCount="indefinite"
+                />
+
+                <ellipse
+                    cx="200"
+                    cy="200"
+                    rx="175"
+                    ry="45"
+                    fill="none"
+                    stroke="rgba(42, 125, 184, 0.30)"
+                    stroke-width="1.5"
+                />
+
+                <ellipse
+                    cx="200"
+                    cy="200"
+                    rx="175"
+                    ry="45"
+                    fill="none"
+                    stroke="rgba(42, 125, 184, 0.65)"
+                    stroke-width="2"
+                    stroke-dasharray="55 850"
+                    stroke-linecap="round">
+
+                    <animate
+                        attributeName="stroke-dashoffset"
+                        from="0"
+                        to="-905"
+                        dur="12s"
+                        repeatCount="indefinite"
+                    />
+                </ellipse>
+
+                <!-- 青色小球 -->
+                <circle r="5" fill="#00abc0">
+                    <animateMotion
+                        dur="12s"
+                        repeatCount="indefinite"
+                        path="M 375 200
+                              A 175 45 0 1 1 25 200
+                              A 175 45 0 1 1 375 200"
+                    />
+                </circle>
+
+            </g>
+
+            <!-- 第二条轨道 -->
+            <g id="orbit-two" transform="rotate(18 200 200)">
+                <animateTransform
+                    type="rotate"
+                    values="18 200 200; 24 200 200; 18 200 200"
+                    dur="22s"
+                    repeatCount="indefinite"
+                />
+    type="rotate"
+    values="18 200 200; 24 200 200; 18 200 200"
+    dur="22s"
+    repeatCount="indefinite"
+/>
+
+                <ellipse
+                    cx="200"
+                    cy="200"
+                    rx="175"
+                    ry="45"
+                    fill="none"
+                    stroke="rgba(0, 179, 215, 0.30)"
+                    stroke-width="1.5"
+                />
+
+                <ellipse
+                    cx="200"
+                    cy="200"
+                    rx="175"
+                    ry="45"
+                    fill="none"
+                    stroke="rgba(0, 179, 215, 0.65)"
+                    stroke-width="2"
+                    stroke-dasharray="55 850"
+                    stroke-linecap="round">
+
+                    <animate
+                        attributeName="stroke-dashoffset"
+                        from="0"
+                        to="905"
+                        dur="15s"
+                        repeatCount="indefinite"
+                    />
+                </ellipse>
+
+                <!-- 蓝色小球 -->
+                <circle r="4" fill="#287eb6">
+                    <animateMotion
+                        dur="15s"
+                        repeatCount="indefinite"
+                        path="M 25 200
+                              A 175 45 0 1 0 375 200
+                              A 175 45 0 1 0 25 200"
+                    />
+                </circle>
+
+            </g>
+        </defs>
+        <!-- 位于轨道和抗体后方的光晕 -->
         <circle
-            cx="200"
-            cy="200"
-            r="186"
-            fill="none"
-            stroke="rgba(42, 125, 184, 0.30)"
-            stroke-width="2"
-            stroke-dasharray="2 12"
+           cx="200"
+           cy="200"
+           r="175"
+           fill="url(#antibody-glow)"
+           pointer-events="none"
         />
+        <!-- 后面的轨道 -->
+        <g transform="translate(0 -10)" clip-path="url(#orbit-back-half)">
+            <use href="#orbit-one" />
+            <use href="#orbit-two" />
+        </g>
 
-        <!-- 内侧细圆环 -->
-        <circle
-            cx="200"
-            cy="200"
-            r="150"
-            fill="none"
-            stroke="rgba(0, 179, 215, 0.22)"
-            stroke-width="1.5"
+        <!-- 抗体图片 -->
+        <g id="floating-antibody">
+        <image
+           href="images/hero-antibody.png"
+           x="40"
+           y="40"
+           width="320"
+           height="320"
+           preserveAspectRatio="xMidYMid meet"
         />
+        </g>
 
-        <!-- 三个轨道节点 -->
-        <circle cx="200" cy="14" r="5"
-                fill="var(--secondary-color)" />
-
-        <circle cx="200" cy="386" r="4"
-                fill="var(--primary-color)" />
-
-        <circle cx="14" cy="200" r="4"
-                fill="var(--primary-color)" />
+        <!-- 前面的轨道 -->
+        <g clip-path="url(#orbit-front-half)">
+            <use href="#orbit-one" />
+            <use href="#orbit-two" />
+        </g>
 
     </svg>
 
-    <div class="hero-logo-chip">
-        <img src="images/logo.png"
-             alt="佰睿壹生物 Bio-reinnovation"
-             class="hero-logo-img">
-    </div>
+</div>
 
 </div>
             </div>
         </div>
-       
-        <div class="hero-scroll-indicator">
-            <span class="mouse">
-                <span class="wheel"></span>
-            </span>
-            <div class="arrow">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
     </section>
-    <!-- 关于我们 Section -->
-    <section class="company-section" id="about" data-aos="fade-up">
-        <div class="container about-grid">
+    <!-- 首页平台数据窄条 -->
+<section class="home-platform-strip" id="about">
+    <div class="home-platform-strip-inner">
 
-            <div class="about-copy">
+        <!-- 左侧标题 -->
+        <div class="home-platform-intro">
+            <p class="home-platform-eyebrow bilingual">
+                <span class="zh">面向下一代 ADC 研发</span>
+                <span class="en">DESIGNED FOR NEXT-GEN ADCs</span>
+            </p>
 
-                <span class="section-eyebrow bilingual">
-                    <span class="en">About Bio-reinnovation</span>
-                    <span class="zh">关于佰睿壹生物</span>
+            <h2 class="home-platform-heading bilingual">
+                <span class="zh">一套底层平台，拓展偶联药物设计边界</span>
+                <span class="en">One Chemistry Platform, Expanding ADC Design Space</span>
+            </h2>
+        </div>
+
+        <!-- 右侧数据 -->
+        <div class="home-platform-stats">
+
+            <div class="home-platform-stat">
+                <strong>4<span class="home-platform-plus">+</span></strong>
+                <span class="bilingual">
+                    <span class="zh">核心技术平台</span>
+                    <span class="en">Core Platforms</span>
                 </span>
+            </div>
 
-                <h2 class="about-heading bilingual">
-                    <span class="en">Empowering the Future of <em>ADC Innovation</em></span>
-                    <span class="zh">用技术创新构建<em>ADC 的未来</em></span>
-                </h2>
+            <div class="home-platform-stat">
+                <strong>1–8</strong>
+                <span class="bilingual">
+                    <span class="zh">精准可调 DAR 范围</span>
+                    <span class="en">Tunable DAR Range</span>
+                </span>
+            </div>
 
-                <p class="about-desc bilingual">
-                    <span class="zh">佰睿壹生物专注于抗体偶联药（ADC）的底层技术创新和双载荷 ADC 药物开发。作为抗体链间二硫键选择性还原技术的开拓者，我们开发了系统性化学定点偶联技术平台 <strong>MCLICK</strong>，该平台能够实现非常多样的 ADC DAR 值和双载荷 ADC 的比例，支持单载荷 AXC 和双载荷 ADC 的精细化设计。同时，抗体链间二硫键选择性还原 / 偶联的技术路径具有卓越的兼容性、广泛的适用性和明确且非常友好的 CMC 成本优势，是赋能 First-in-Class 和 Best-in-Class ADC 差异化创新的强大工具。</span>
+            <div class="home-platform-stat">
+                <strong>2–3</strong>
+                <span class="bilingual">
+                    <span class="zh">多载荷组合能力</span>
+                    <span class="en">Payload Modalities</span>
+                </span>
+            </div>
 
-                    <span class="en">Bio-reinnovation focuses on fundamental technological innovation in Antibody-Drug Conjugates (ADC) and the development of dual-payload ADC drugs. As a pioneer of interchain disulfide bond selective reduction technology, we have developed the systematic site-specific chemical conjugation platform <strong>MCLICK</strong>, which enables highly diverse ADC DAR values and dual-payload ADC ratios, supporting the precise design of both single-payload AXC and dual-payload ADCs. Meanwhile, the interchain disulfide bond selective reduction / conjugation approach offers excellent compatibility, broad applicability, and clear, highly favorable CMC cost advantages, making it a powerful tool to empower First-in-Class and Best-in-Class ADC differentiated innovation.</span>
+        </div>
+    </div>
+</section>
+    <!-- 首页核心技术平台 -->
+<section class="home-tech-section" id="technology">
+    <div class="home-tech-inner">
+
+        <!-- 标题与介绍 -->
+        <div class="home-tech-header">
+            <div>
+                <p class="home-tech-eyebrow bilingual">
+                    <span class="zh">核心技术平台矩阵</span>
+                    <span class="en">OUR TECHNOLOGY PLATFORMS</span>
                 </p>
 
-                <div class="about-stats">
-
-                    <div class="about-stat">
-                        <span class="stat-num">4</span>
-                        <span class="stat-lbl bilingual">
-                            <span class="zh">核心技术平台</span>
-                            <span class="en">Platforms</span>
-                        </span>
-                    </div>
-
-                    <div class="about-stat">
-                        <span class="stat-num">1&ndash;8</span>
-                        <span class="stat-lbl bilingual">
-                            <span class="zh">可调 DAR 值</span>
-                            <span class="en">Tunable DAR</span>
-                        </span>
-                    </div>
-
-                    <div class="about-stat">
-                        <span class="stat-num">2&ndash;3</span>
-                        <span class="stat-lbl bilingual">
-                            <span class="zh">载荷类型</span>
-                            <span class="en">Payloads</span>
-                        </span>
-                    </div>
-
-                </div>
+                <h2 class="home-tech-heading bilingual">
+                    <span class="zh">从偶联出发，<strong>系统化构建可能</strong></span>
+                    <span class="en">From Conjugation to <strong>New Possibilities</strong></span>
+                </h2>
             </div>
 
-            <div class="about-visual">
-                <div class="brand-showcase">
+            <p class="home-tech-intro bilingual">
+                <span class="zh">
+                    覆盖化学定点偶联、亲水性连接子、超低 DAR 设计与双载荷组合，四大模块可按研发需求灵活协同。
+                </span>
+                <span class="en">
+                    From site-specific conjugation and hydrophilic linkers to ultra-low DAR design and dual-payload combinations, our four platforms can be combined to support different development needs.
+                </span>
+            </p>
+        </div>
 
-                    <img src="images/logo.png"
-                         alt="佰睿壹生物 Bio-reinnovation"
-                         class="brand-logo">
+        <!-- 四个平台卡片 -->
+        <div class="home-tech-cards">
 
-                    <span class="brand-divider" aria-hidden="true"></span>
+    <!-- MCLICK -->
+    <a href="pages/technology.html#mclick-detail" class="home-tech-card">
+        <div class="home-tech-card-top">
+        </div>
 
-                    <img src="images/mclick111.png"
-                         alt="MCLICK Platform"
-                         class="brand-platform">
+        <h3>MCLICK™</h3>
 
-                    <span class="brand-caption bilingual">
-                        <span class="en">MCLICK® Platform · Systematic Site-specific Conjugation</span>
-                        <span class="zh">MCLICK® 平台 · 系统性化学定点偶联</span>
-                    </span>
+        <h4 class="bilingual">
+            <span class="zh">化学定点偶联</span>
+            <span class="en">Site-Specific Conjugation</span>
+        </h4>
+    </a>
 
-                </div>
-            </div>
+    <!-- HILT -->
+    <a href="pages/technology.html#technology" class="home-tech-card">
+        <div class="home-tech-card-top">
+        </div>
+
+        <h3>HILT™</h3>
+
+        <h4 class="bilingual">
+            <span class="zh">亲水性连接子-载荷</span>
+            <span class="en">Hydrophilic Linker-Payloads</span>
+        </h4>
+    </a>
+
+    <!-- UDAC -->
+    <a href="pages/technology.html#technology" class="home-tech-card">
+        <div class="home-tech-card-top">
+        </div>
+
+        <h3>UDAC™</h3>
+
+        <h4 class="bilingual">
+            <span class="zh">超低 DAR 偶联设计</span>
+            <span class="en">Ultra-Low DAR Design</span>
+        </h4>
+    </a>
+
+    <!-- DPAC -->
+    <a href="pages/technology.html#technology" class="home-tech-card">
+        <div class="home-tech-card-top">
+        </div>
+
+        <h3>DPAC™</h3>
+
+        <h4 class="bilingual">
+            <span class="zh">双载荷 ADC 组装</span>
+            <span class="en">Dual-Payload ADC Assembly</span>
+        </h4>
+    </a>
+
+</div>
+    </div>
+    </section>
+    <!-- 首页项目技术评估横幅 -->
+<section class="evaluation-cta-section home-evaluation-banner">
+    <div class="evaluation-cta-card">
+        <div class="evaluation-cta-content">
+
+            <span class="evaluation-cta-label bilingual">
+                <span class="zh">精准 · 灵活 · 可开发性</span>
+                <span class="en">PRECISION · FLEXIBILITY · DEVELOPABILITY</span>
+            </span>
+
+            <h2 class="bilingual">
+                <span class="zh">为复杂分子设计，提供更灵活的技术路径</span>
+                <span class="en">Flexible Technical Solutions for Complex Molecular Design</span>
+            </h2>
+
+            <p class="bilingual">
+                <span class="zh">
+                    无论您正在探索新的 ADC / AXC 项目，还是已有明确的偶联需求，
+                    佰睿壹可基于 MCLICK™、UDAC™、HILT™ 与 DPAC™ 平台，
+                    为您的项目提供技术评估与方案支持。
+                </span>
+                <span class="en">
+                    Whether you are exploring a new ADC / AXC project or have a specific conjugation need, BioReinno can provide technical evaluation and solution support through our MCLICK™, UDAC™, HILT™ and DPAC™ platforms.
+                </span>
+            </p>
+
+            <a href="project-evaluation.html"
+               class="evaluation-learn-more bilingual">
+                <span class="zh">了解合作方式 →</span>
+                <span class="en">Explore Collaboration Models →</span>
+            </a>
 
         </div>
-    </section>
+    </div>
+</section>
+    <!-- 首页新闻 -->
+<section class="home-news-section" id="news">
+    <div class="home-news-inner">
 
-    <section class="news-section news-modern" id="news" data-aos="fade-up">
-        <div class="news-container">
-            <div class="news-left">
-                <div class="news-logo">
-                    <span class="news-logo-icon"><i class="fas fa-flask"></i></span>
-                    <span class="news-logo-text bilingual">
-                        <span class="zh">佰睿壹生物</span>
-                        <span class="en">Bio-reinnovation</span>
-                    </span>
-                </div>
-                <div class="news-title-main bilingual">
-                    <span class="zh">新闻</span>
-                    <span class="en">NEWS</span>
-                </div>
-                <a href="pages/news.html" class="bilingual" style="margin-top: 20px; display: inline-flex; align-items: center; gap: 8px; color: var(--primary-color); font-weight: 600; text-decoration: none; font-size: 1rem; padding: 8px 18px; background: rgba(42, 125, 184, 0.08); border-radius: 20px; transition: all 0.3s ease;">
-                    <span class="zh">全部新闻</span>
-                    <span class="en">View All News</span>
-                    <i class="fas fa-arrow-right" style="font-size: 0.85rem;"></i>
-                </a>
-            </div>
-            <div class="news-list-modern">
-                <a class="news-card" href="pages/news-detail-20261013.html">
-                    <div class="news-card-title bilingual"><span class="zh">佰睿壹生物作为官方合作伙伴亮相第17届 World ADC 大会，全方位展示 DAR1 ADC/AXC 与双载荷 ADC 平台及管线突破</span><span class="en">Bio-reinnovation Participates in 17th World ADC San Diego as Official Partner, Showcasing Breakthroughs in DAR1 ADC/AXC and Dual-Payload ADC Platforms and Pipeline</span></div>
-                    <div class="news-card-meta bilingual"><span class="zh">2026年10月13日 | 圣地亚哥</span><span class="en">October 13, 2026 | San Diego</span></div>
-                    <div class="news-card-arrow"><span><i class="fas fa-arrow-right"></i></span></div>
-                </a>
-                <a class="news-card" href="pages/news-detail-20251105.html">
-                    <div class="news-card-title bilingual"><span class="zh">佰睿壹生物亮相第16届World ADC大会，MCLICK™平台突破定点偶联技术瓶颈</span><span class="en">BioReinno Unveils MCLICK™ Platform at 16th World ADC Conference, Breaking Through Site-Specific Conjugation Bottlenecks</span></div>
-                    <div class="news-card-meta bilingual"><span class="zh">2025年11月5日 | 圣地亚哥</span><span class="en">November 5, 2025 | San Diego</span></div>
-                    <div class="news-card-arrow"><span><i class="fas fa-arrow-right"></i></span></div>
-                </a>
-                <a class="news-card" href="pages/news-detail-20250424.html">
-                    <div class="news-card-title bilingual"><span class="zh">佰睿壹生物与药明合联达成技术战略合作</span><span class="en">Bio-reinnovation and WuXi XDC Enter Strategic Technology Collaboration</span></div>
-                    <div class="news-card-meta bilingual"><span class="zh">2025年4月24日 | 江苏</span><span class="en">April 24, 2025 | Jiangsu</span></div>
-                    <div class="news-card-arrow"><span><i class="fas fa-arrow-right"></i></span></div>
-                </a>
-                <a class="news-card" href="pages/news-detail-20240315.html" style="display: none;">
-                    <div class="news-card-title bilingual"><span class="zh">佰睿壹生物在World ADC会议上发布最新偶联技术壁报</span><span class="en">Bio-reinnovation Presents Latest Conjugation Technology at World ADC Conference</span></div>
-                    <div class="news-card-meta bilingual"><span class="zh">2024年3月15日 | 旧金山</span><span class="en">March 15, 2024 | San Francisco</span></div>
-                    <div class="news-card-arrow"><span><i class="fas fa-arrow-right"></i></span></div>
-                </a>
-            </div>
+        <!-- 标题栏 -->
+        <div class="home-news-header">
+            <h2 class="home-news-heading bilingual">
+                <span class="zh">新闻 <small>NEWS</small></span>
+                <span class="en">News</span>
+            </h2>
+
+            <a href="pages/news.html" class="home-news-all bilingual">
+                <span class="zh">全部新闻 →</span>
+                <span class="en">All News →</span>
+            </a>
         </div>
-    </section>
+
+        <!-- 新闻列表 -->
+        <div class="home-news-grid">
+
+            <a href="pages/news-detail-20261013.html" class="home-news-item">
+                <span class="home-news-date bilingual">
+                    <span class="zh">2026年10月13日 · 圣地亚哥</span>
+                    <span class="en">October 13, 2026 · San Diego</span>
+                </span>
+
+                <h3 class="bilingual">
+                    <span class="zh">
+                        佰睿壹生物作为官方合作伙伴亮相第17届 World ADC 大会，全方位展示 DAR1 ADC/AXC 与双载荷 ADC 平台及管线突破
+                    </span>
+                    <span class="en">
+                        Bio-reinnovation Participates in the 17th World ADC San Diego as Official Partner, Showcasing DAR1 ADC/AXC and Dual-Payload ADC Platforms and Pipeline
+                    </span>
+                </h3>
+            </a>
+
+            <a href="pages/news-detail-20251105.html" class="home-news-item">
+                <span class="home-news-date bilingual">
+                    <span class="zh">2025年11月5日 · 圣地亚哥</span>
+                    <span class="en">November 5, 2025 · San Diego</span>
+                </span>
+
+                <h3 class="bilingual">
+                    <span class="zh">
+                        佰睿壹生物亮相第16届 World ADC 大会，MCLICK™ 平台突破定点偶联技术瓶颈
+                    </span>
+                    <span class="en">
+                        BioReinno Unveils MCLICK™ Platform at the 16th World ADC Conference
+                    </span>
+                </h3>
+            </a>
+
+            <a href="pages/news-detail-20250424.html" class="home-news-item">
+                <span class="home-news-date bilingual">
+                    <span class="zh">2025年4月24日 · 江苏</span>
+                    <span class="en">April 24, 2025 · Jiangsu</span>
+                </span>
+
+                <h3 class="bilingual">
+                    <span class="zh">佰睿壹生物与药明合联达成技术战略合作</span>
+                    <span class="en">Bio-reinnovation and WuXi XDC Enter Strategic Technology Collaboration</span>
+                </h3>
+            </a>
+
+        </div>
+    </div>
+</section>
     
     <!-- 页脚 -->
     <button id="backToTopBtn" class="back-to-top-btn bilingual">

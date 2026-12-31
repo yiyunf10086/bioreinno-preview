@@ -287,18 +287,7 @@ window.addEventListener('scroll', function() {
 document.getElementById('backToTopBtn')?.addEventListener('click', function() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 });
-// 首页拉帘效果
-const heroSection = document.querySelector('#home.hero-section');
 
-if (heroSection) {
-    window.addEventListener('scroll', () => {
-        const scrollY = window.scrollY;
-        const heroHeight = heroSection.offsetHeight;
-        const moveY = Math.min(scrollY, heroHeight);
-
-        heroSection.style.transform = `translateY(-${moveY}px)`;
-    });
-}
 
 // 图片点击放大功能
 (function(){
@@ -1117,4 +1106,83 @@ Submitted via BioReinnovation Website
 
     }
 
+})();
+/* 首页抗体：随机方向漂动并在边界反弹 */
+(function () {
+    function initFloatingAntibody() {
+        const antibody = document.getElementById('floating-antibody');
+
+        // 其他页面没有抗体时，不执行
+        if (!antibody) return;
+
+        // 用户选择减少动态效果时，保持静止
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            return;
+        }
+
+        // 允许移动的范围
+        const limitX = 12;
+        const limitY = 10;
+
+        // 每秒移动速度
+        const speed = 2;
+        let angle = Math.random() * Math.PI * 2;
+        let velocityX = Math.cos(angle) * speed;
+        let velocityY = Math.sin(angle) * speed;
+
+        let x = 0;
+        let y = 0;
+        let previousTime = null;
+        let elapsed = 0;
+
+        function animate(time) {
+            if (previousTime === null) previousTime = time;
+
+            // 避免切换标签页后位置突然跳动
+            const delta = Math.min((time - previousTime) / 1000, 0.05);
+            previousTime = time;
+            elapsed += delta;
+
+            x += velocityX * delta;
+            y += velocityY * delta;
+
+            // 碰到边界后反弹，并稍微改变方向
+            if (x >= limitX || x <= -limitX) {
+                x = Math.max(-limitX, Math.min(limitX, x));
+                velocityX = x > 0 ? -Math.abs(velocityX) : Math.abs(velocityX);
+                velocityY += (Math.random() - 0.5) * 1.5;
+            }
+
+            if (y >= limitY || y <= -limitY) {
+                y = Math.max(-limitY, Math.min(limitY, y));
+                velocityY = y > 0 ? -Math.abs(velocityY) : Math.abs(velocityY);
+                velocityX += (Math.random() - 0.5) * 1.5;
+            }
+
+            // 保持移动速度稳定
+            const currentSpeed = Math.hypot(velocityX, velocityY);
+            if (currentSpeed > 0) {
+                velocityX = velocityX / currentSpeed * speed;
+                velocityY = velocityY / currentSpeed * speed;
+            }
+
+            // 左右轻轻摇摆，最大约 3 度
+            const rotation = Math.sin(elapsed * Math.PI / 5) * 3;
+
+            antibody.setAttribute(
+                'transform',
+                `translate(${x} ${y}) rotate(${rotation} 200 200)`
+            );
+
+            requestAnimationFrame(animate);
+        }
+
+        requestAnimationFrame(animate);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initFloatingAntibody);
+    } else {
+        initFloatingAntibody();
+    }
 })();

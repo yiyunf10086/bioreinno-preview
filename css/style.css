@@ -288,12 +288,13 @@ body {
    [03] 首页首屏展板 (Hero Section, Dual-Color Title & Orbit Ring)
    ========================================================================== */
 .hero-section {
-    height: 100vh;
-    background: linear-gradient(135deg, #e0eaf5 0%, #f4f8fb 50%, #e6f0f9 100%);
+    height: auto;
+    min-height: 84.5vh;
+    background: #f5f9ff;
     display: flex;
     align-items: center;
     color: var(--text-main);
-    padding-top: 80px;
+    padding: 120px 0 45px;
     position: relative;
     overflow: hidden;
 }
@@ -322,7 +323,7 @@ body {
 #home.hero-section + .company-section {
     position: relative;
     z-index: 1;
-    margin-top: -35vh;
+    margin-top: 0;
 }
 
 .hero-container {
@@ -331,7 +332,7 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     width: 100%;
-    height: 100%;
+    height:  auto;
     padding: 0 20px;
     position: relative;
     z-index: 1;
@@ -345,6 +346,8 @@ body {
 .hero-content {
     max-width: 650px;
     padding: 0;
+    position: relative;
+    top: -10px;
     /* Removed glassmorphism box for a cleaner, Torl Bio style */
 }
 
@@ -357,12 +360,14 @@ body {
     letter-spacing: 1.4px;
     text-transform: uppercase;
     color: var(--primary-color);
-    background: rgba(42, 125, 184, 0.08);
+    background: rgba(30, 97, 145, 0.08);
     border: 1px solid rgba(42, 125, 184, 0.18);
     padding: 7px 15px;
     border-radius: 999px;
     margin-bottom: 24px;
     line-height: 1.35;
+    position: relative;
+    top: -15px;
 }
 
 .hero-eyebrow .eb-dot {
@@ -383,30 +388,25 @@ body {
     font-weight: 700;
     line-height: 1.08;
     letter-spacing: -2px;
-    color: var(--ink);
-    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
+    
 
-/* 首页 Hero 主标题双色品牌配色（蓝 + 琥珀金） */
-.hero-content h1 .title-blue {
-    color: #287DB8;
+    /* 深蓝黑色 */
+    color: #14294a;
     background: none;
-    -webkit-text-fill-color: #287DB8;
+    -webkit-text-fill-color: #122746;
 }
 
+/* 首页大标题统一使用深蓝黑色 */
+.hero-content h1 .title-blue,
 .hero-content h1 .title-gold {
-    color: #F28C28;
+    color: #193154;
     background: none;
-    -webkit-text-fill-color: #F28C28;
-    display: inline;
+    -webkit-text-fill-color: #193154;
 }
 
 /* 中文主标题两行行高与字距微调 */
 .hero-content h1 .zh {
-    line-height: 1.25;
+    line-height: 1.4;
     letter-spacing: -1px;
 }
 
@@ -417,12 +417,26 @@ body {
     margin-bottom: 30px;
     color: var(--text-muted);
 }
-
+/* 电脑端加宽首页介绍文字 */
+@media (min-width: 1000px) {
+    .hero-content .description {
+        width: calc(100% + 60px);
+    }
+}
 .hero-right {
     flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
+}
+/* 首页英文标题：桌面端保持两行 */
+@media (min-width: 1000px) {
+    .hero-content h1 .en {
+        font-size: 52px;
+        line-height: 1.3;
+        letter-spacing: -1.5px;
+        white-space: nowrap;
+    }
 }
 
 /* 右侧：干净的白色旋转 logo 环（取代深色星空展板） */
@@ -437,6 +451,8 @@ body {
     align-items: center;
     justify-content: center;
     gap: 22px;
+
+    transform: translateX(60px) scale(0.92);
 }
 
 /* 旋转轨道：极简细环 + 少量节点，缓慢自转，呼应 ADC 偶联/运转感，但不花哨 */
@@ -448,7 +464,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    transform: scale(1.55);
+    transform: translateX(25px) scale(1.4);
 }
 
 .hero-ring {
@@ -457,37 +473,30 @@ body {
     width: 100%;
     height: 100%;
     transform-origin: 50% 50%;
-    animation: molSpin 24s linear infinite;
-}
-
-@keyframes molSpin {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(360deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .hero-ring { animation: none; }
 }
 
-/* 中心白色圆形 logo 片：干净、高对比，是 hero 的主视觉资产 */
+/* 首页抗体图片容器 */
 .hero-logo-chip {
     position: relative;
     z-index: 2;
-    width: 62%;
+    width: 78%;
     aspect-ratio: 1 / 1;
-    background: radial-gradient(130% 130% at 32% 22%, #ffffff 0%, #f1f8fe 68%, #e4f0fb 100%);
-    border-radius: 50%;
+
+    background: transparent;
+    box-shadow: none;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow:
-        0 24px 50px -22px rgba(11, 37, 69, 0.4),
-        0 0 0 1px rgba(42, 125, 184, 0.12);
 }
 
 .hero-logo-img {
     width: 90%;
-    max-width: 320px;
+    max-width: 440px;
     height: auto;
     display: block;
 }
@@ -499,6 +508,14 @@ body {
     margin-top: 34px;
     text-align: left;
 }
+/* 首页“了解技术平台”按钮颜色 */
+.hero-cta .cta-button {
+    background: linear-gradient(135deg, #1f8ad7, #224991);
+    border-radius: 8px;
+    padding: 9px 17px;
+}
+
+
 
 .cta-button {
     display: inline-block;
@@ -520,18 +537,6 @@ body {
     color: var(--secondary-color);
     transform: translateY(-2px);
     box-shadow: 0 14px 30px -10px rgba(33, 118, 193, 0.6);
-}
-
-/* 滚动指示器样式 */
-.hero-scroll-indicator {
-    position: absolute;
-    bottom: 30px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: var(--primary-color);
 }
 
 .mouse {
@@ -961,9 +966,6 @@ body:not(.lang-en) .advantages-section .our-advantages h3::after {
 
 @media (max-width: 640px) {
     /* Hero section 手机端 */
-        .hero-scroll-indicator {
-        display: none;
-    }
     .hero-content h1 {
         font-size: clamp(27px, 8vw, 34px);
         letter-spacing: -0.8px;
@@ -1680,8 +1682,8 @@ body:not(.lang-en) .advantages-section .our-advantages h3::after {
 /* 标题跨栏 + 正文左栏 / 品牌卡片右栏跨行（基于 display: contents 重排） */
 .about-grid {
     display: grid;
-    grid-template-columns: 1fr 0.88fr;
-    gap: 20px 64px;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.7fr);
+    gap: 20px 48px;
     align-items: start;
     padding: 30px 20px;
 }
@@ -1700,10 +1702,10 @@ body:not(.lang-en) .advantages-section .our-advantages h3::after {
 .about-copy > .about-heading { grid-column: 1 / -1; max-width: 920px; }
 .about-copy > .about-desc {
     grid-column: 1;
-    border-left: 2px solid var(--line-strong);
+    border-left: 2px solid #8fb8ca;
     padding-left: 26px;
 }
-.about-copy > .about-stats { grid-column: 1; }
+.about-copy > .about-stats { grid-column: 1 / -1; }
 .about-visual {
     flex: 1 1 340px;
     min-width: 280px;
@@ -1732,7 +1734,7 @@ body:not(.lang-en) .advantages-section .our-advantages h3::after {
     margin: 0 0 26px;
     text-align: left;
 }
-.about-heading em { font-style: normal; color: var(--primary-color); font-weight: 800;
+.about-heading em { font-style: normal; color: #0e2742; font-weight: 800;
  }
  .about-heading .zh em {
     display: block;
@@ -1742,16 +1744,24 @@ body:not(.lang-en) .advantages-section .our-advantages h3::after {
 }
 .about-desc {
     font-size: 1.06rem;
-    line-height: 2;
+    line-height: 1.5;
     color: var(--text-muted);
     margin: 0 0 40px;
-    max-width: 68ch;
+    max-width: none;
+}
+
+
+/* 英文正文：缩小字号和行距 */
+html[lang="en"] .about-page #about .about-desc {
+    font-size: 0.93rem;
+    line-height: 1.5;
 }
 .about-desc strong { color: var(--ink); font-weight: 700; }
 .about-stats {
     display: flex;
     flex-wrap: nowrap;
     align-items: flex-start;
+    justify-content: flex-end;
     gap: 52px;
     padding-top: 26px;
     margin-top: 8px;
@@ -1783,29 +1793,14 @@ body:not(.lang-en) .advantages-section .our-advantages h3::after {
 .brand-showcase {
     width: 100%;
     max-width: 420px;
-    background: #fff;
-    border: 1px solid rgba(42, 125, 184, 0.10);
-    border-radius: 22px;
-    padding: 46px 40px 38px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 30px 10px;
     text-align: center;
-    box-shadow: 0 26px 54px -30px rgba(11, 37, 69, 0.32);
-}
-/* 英文版右侧展示框加高 */
-html[lang="en"] .brand-showcase {
-    min-height: 360px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-/* 英文版：拉开右侧品牌卡片内部间距 */
-html[lang="en"] .brand-logo {
-    margin-bottom: 10px;
+    box-shadow: none;
 }
 
-html[lang="en"] .brand-divider {
-    margin-top: 12px;
-    margin-bottom: 10px;
-}
 
 html[lang="en"] .brand-platform {
     margin-top: 0;
@@ -1815,41 +1810,26 @@ html[lang="en"] .brand-platform {
 html[lang="en"] .brand-caption {
     margin-top: 0;
 }
-/* 横版公司 logo（434×71，自带近白底）：白底锁版，放大为主角 */
-.brand-logo {
-    display: block;
-    width: 100%;
-    max-width: 285px;
-    height: auto;
-    margin: 0 auto;
-}
-/* 中文版：顶部蓝色公司 Logo 稍微上移 */
-html[lang="zh-CN"] .brand-logo {
-    transform: translateY(-6px);
-}
 
-.brand-divider {
-    display: block;
-    width: 56px;
-    height: 1px;
-    background: rgba(42, 125, 184, 0.28);
-    margin: 20px auto;
-}
+
 
 /* MCLICK 字标：已裁掉原图四周的大量留白（1463×543），按宽标比例给尺幅 */
 
 .brand-platform {
     display: block;
-    width: 90%;
-    max-width: 340px;
+    width: 130%;
+    max-width: none;
     height: auto;
     margin: -20px auto 16px;
     mix-blend-mode: multiply;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .brand-caption {
     display: block;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 600;
     letter-spacing: 1.2px;
     text-transform: uppercase;
@@ -2032,7 +2012,6 @@ html[lang="zh-CN"] .brand-logo {
 
 /* ---- 8. 背景：分带底色 + 极细网格纹理（科学坐标纸质感） ----
    注意：子页也复用了 hero-section / pipeline-section / news-section 这些类名，首页专属规则一律用 #home / #id 收窄 */
-.company-section,
 .tech-platform-intro,
 .advantages-section,
 .mclick-home-section,
@@ -2243,6 +2222,14 @@ html[lang="zh-CN"] .brand-logo {
         repeat(2, minmax(0, 1fr));
 
     gap: 16px;
+
+    /* 四个平台之间的浅黑色分割线 */
+    background-image:
+        linear-gradient(rgba(34, 58, 77, 0.2), rgba(43, 71, 92, 0.2)),
+        linear-gradient(rgba(45, 73, 94, 0.2), rgba(53, 79, 98, 0.2));
+    background-size: 1px 80%, 80% 1px;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 /* ================= 四张卡片 ================= */
 
@@ -2254,36 +2241,27 @@ html[lang="zh-CN"] .brand-logo {
     height: 210px;
 
     box-sizing: border-box;
-
     padding: 25px 26px;
 
     display: flex;
     flex-direction: column;
 
-    background: #ffffff;
-
-    border: 1px solid rgba(42, 125, 184, 0.20);
-    border-radius: 10px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 
     text-decoration: none;
     color: inherit;
-
     cursor: pointer;
 
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease,
-        border-color 0.25s ease;
+    transition: transform 0.25s ease;
 }
 
 
 .platform-alt-card:hover {
     transform: translateY(-3px);
-
-    border-color: rgba(42, 125, 184, 0.38);
-
-    box-shadow:
-        0 12px 28px rgba(25, 68, 100, 0.08);
+    box-shadow: none;
 }
 
 
@@ -2295,7 +2273,7 @@ html[lang="zh-CN"] .brand-logo {
 
     color: #173754;
 
-    font-size: 21px;
+    font-size: 26px;
     font-weight: 600;
     line-height: 1.2;
 
@@ -2332,25 +2310,15 @@ html[lang="zh-CN"] .brand-logo {
 /* ================= 四个平台颜色 ================= */
 
 .platform-mclick .platform-alt-number,
-.platform-mclick .platform-alt-link {
-    color: #2388bd;
-}
-
+.platform-mclick .platform-alt-link,
 .platform-hilt .platform-alt-number,
-.platform-hilt .platform-alt-link {
-    color: #078d76;
-}
-
+.platform-hilt .platform-alt-link,
 .platform-udac .platform-alt-number,
-.platform-udac .platform-alt-link {
-    color: #6757c8;
-}
-
+.platform-udac .platform-alt-link,
 .platform-dpac .platform-alt-number,
 .platform-dpac .platform-alt-link {
-    color: #d88922;
+    color: #003260;
 }
-
 
 /* ================= 平板 ================= */
 
@@ -2389,7 +2357,8 @@ html[lang="zh-CN"] .brand-logo {
     }
 
     .platform-alt-cards {
-        grid-template-columns: 1fr;
+    grid-template-columns: 1fr;
+    background-image: none;
     }
 }
 
@@ -2415,20 +2384,11 @@ html[lang="zh-CN"] .brand-logo {
 }
 
 /* 四个平台名称颜色 */
-.platform-mclick h3 {
-    color: #2388bd;
-}
-
-.platform-hilt h3 {
-    color: #078d76;
-}
-
-.platform-udac h3 {
-    color: #6757c8;
-}
-
+.platform-mclick h3,
+.platform-hilt h3,
+.platform-udac h3,
 .platform-dpac h3 {
-    color: #d88922;
+    color: #0081b8;
 }
 
 /* 4. 四个平台下面的说明文字 */
@@ -3674,10 +3634,13 @@ html[lang="zh-CN"] .brand-logo {
 
 .about-page .company-section {
     padding-top: 45px !important;
+    background-color: #f3f8ff;
 }
 /* 技术平台页面：统一顶部小标题 */
 .about-page #technology.tech-platform-intro {
     padding-top: 110px !important;
+    background-image: none;
+    background-color: #feffff;
 }
 
 .about-page #technology .technology-inner-eyebrow {
@@ -3728,7 +3691,6 @@ body.about-page:has(.contact-page-eyebrow) .about-page-main {
 }
 
 body.about-page:has(.contact-page-eyebrow) .evaluation-cta-section {
-    padding-top: 16px !important;
     padding-bottom: 70px;
 }
 /* 联系我们页面：标题与卡片统一布局 */
@@ -4311,8 +4273,6 @@ body.about-page .evaluation-cta-section .contact-page-eyebrow {
 
 /* 表单面板 */
 .quick-inquiry-panel {
-    width: 360px;
-    padding: 22px 24px;
     background: #ffffff;
     border: 1px solid #e1ebf2;
     border-radius: 18px;
@@ -4422,16 +4382,9 @@ body.about-page .evaluation-cta-section .contact-page-eyebrow {
     text-align: center;
 }
 
-/* 手机端 */
-@media (max-width: 768px) {
-    .quick-inquiry-panel {
-        width: min(360px, calc(100vw - 32px));
-        padding: 20px;
-    }
-}
 /* 快捷咨询第二轮优化 */
 .quick-inquiry-panel {
-    width: 340px !important;
+    width: min(340px, calc(100vw - 32px)) !important;
     padding: 18px 20px !important;
     border-radius: 16px;
 }
@@ -5495,4 +5448,542 @@ body:not(.lang-en) .news-main .subpage-hero .section-title::after {
         font-size: 13px !important;
     }
 
+}
+/* 首页抗体区域的信息卡片 */
+.hero-info-card {
+    position: absolute;
+    z-index: 5;
+    min-width: 115px;
+    padding: 10px 12px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(42, 125, 184, 0.15);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(31, 84, 116, 0.10);
+    line-height: 1.3;
+}
+
+.hero-info-card-dar {
+    top: -4%;
+    right: -18%;
+}
+
+.hero-info-card-payload {
+    bottom: 6%;
+    left: -4%;
+}
+
+.hero-info-label,
+.hero-info-detail {
+    display: block;
+    color: #596b7b;
+}
+
+.hero-info-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.hero-info-value {
+    display: block;
+    margin: 2px 0;
+    color: #212c52;
+    font-size: 17px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+.hero-info-card-payload .hero-info-value {
+    color: #064388;
+}
+
+.hero-info-detail {
+    font-size: 11px;
+}
+
+/* 手机屏幕上缩小卡片 */
+@media (max-width: 768px) {
+    .hero-info-card {
+        min-width: 110px;
+        padding: 10px 12px;
+    }
+
+    .hero-info-card-dar {
+        right: 0;
+    }
+
+    .hero-info-card-payload {
+        left: 0;
+    }
+
+    .hero-info-value {
+        font-size: 16px;
+    }
+}
+/* 首页平台数据窄条 */
+.home-platform-strip {
+    background: linear-gradient(110deg, #0a2242 0%, #0c4c80 58%, #0789c6 100%);
+    color: #ffffff;
+    padding: 30px 0;
+}
+
+.home-platform-strip-inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+/* 左侧文字 */
+.home-platform-intro {
+    flex: 1;
+}
+
+.home-platform-eyebrow {
+    margin: 0 0 10px;
+    color: #87e0e4;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.home-platform-heading {
+    margin: 0;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* 右侧三组数据 */
+.home-platform-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 35px;
+    width: 540px;
+    flex-shrink: 0;
+    position: relative;
+    left: 60px;
+}
+.home-platform-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+.home-platform-stat strong {
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 1;
+}
+.home-platform-plus {
+    color: #54e0d9;
+}
+
+.home-platform-stat > span {
+    color: #d8edf6;
+    font-size: 14px;
+}
+
+/* 较窄屏幕：允许内容换行 */
+@media (max-width: 900px) {
+    .home-platform-strip-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .home-platform-stats {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    left: 0;
+}
+
+    .home-platform-heading {
+        font-size: 20px;
+    }
+
+    .home-platform-stat strong {
+        font-size: 30px;
+    }
+}
+/* 首页核心技术平台 */
+.home-tech-section {
+    padding: 140px 0 150px;
+    background: #ffffff;
+}
+
+.home-tech-inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 标题区域 */
+.home-tech-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 45px;
+    margin-bottom: 65px;
+}
+
+.home-tech-eyebrow {
+    margin: 0 0 14px;
+    color: #0789bd;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.home-tech-heading {
+    margin: 0;
+    color: #173452;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.home-tech-heading strong {
+    color: #102b49;
+    font-weight: 700;
+}
+
+.home-tech-intro {
+    max-width: 420px;
+    margin: 0;
+    color: #526474;
+    font-size: 15px;
+    line-height: 1.8;
+}
+/* 只调整中文版平台介绍的位置 */
+@media (min-width: 901px) {
+    .home-tech-intro .zh {
+        position: relative;
+        top: 30px;
+    }
+}
+
+/* 四张卡片 */
+.home-tech-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+}
+
+.home-tech-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    min-width: 0;
+    padding: 40px 15px;
+    background: transparent;
+    border: none;
+    border-right: 1px solid #e1edf2;
+    border-radius: 0;
+    box-shadow: none;
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+}
+
+/* 最后一组右侧不显示分隔线 */
+.home-tech-card:last-child {
+    border-right: none;
+}
+/* 鼠标经过卡片时的阴影效果 */
+.home-tech-card:hover,
+.home-tech-card:focus-within {
+    transform: translateY(-3px);
+    box-shadow: none;
+}
+.home-tech-card-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 16px;
+    color: #879eae;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.home-tech-card-top img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.home-tech-card h3 {
+    margin: 0 0 10px;
+    color:  #006ea5;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.home-tech-card h4 {
+    margin: 0;
+    color: #71808c;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.home-tech-card p {
+    margin: 0 0 22px;
+    color: #657786;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.home-tech-link {
+    margin-top: auto;
+    color: #0789bd;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+/* “了解详情”的颜色与平台名称一致 */
+.home-tech-card:nth-child(1) .home-tech-link {
+    color: #287fb2; /* MCLICK：蓝色 */
+}
+
+.home-tech-card:nth-child(2) .home-tech-link {
+    color: #078f7e; /* HILT：青绿色 */
+}
+
+.home-tech-card:nth-child(3) .home-tech-link {
+    color: #6c55bf; /* UDAC：紫色 */
+}
+
+.home-tech-card:nth-child(4) .home-tech-link {
+    color: #dc8c21; /* DPAC：橙色 */
+}
+
+.home-tech-link:hover {
+    color: #005f86;
+    text-decoration: underline;
+}
+
+/* 平板 */
+@media (max-width: 900px) {
+    .home-tech-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .home-tech-intro {
+        max-width: 100%;
+    }
+
+    .home-tech-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 手机 */
+@media (max-width: 560px) {
+    .home-tech-section {
+        padding: 60px 0 70px;
+    }
+
+    .home-tech-heading {
+        font-size: 28px;
+    }
+
+    .home-tech-cards {
+        grid-template-columns: 1fr;
+    }
+}
+/* 首页项目评估横幅 */
+.home-evaluation-banner {
+    padding: 0;
+    background:
+    linear-gradient(
+        90deg,
+        #ffffff 0%,
+        #e3f0f5 48%,
+        rgba(214, 236, 245, 0.88) 64%,
+        rgba(22, 120, 211, 0.308) 100%
+    ),
+    url("../images/project-evaluation-bg.png");
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+}
+
+.home-evaluation-banner .evaluation-cta-card {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.home-evaluation-banner .evaluation-cta-card::before {
+    display: none;
+}
+
+.home-evaluation-banner .evaluation-cta-content {
+    max-width: 700px;
+}
+
+.home-evaluation-banner .evaluation-cta-label {
+    color: #078f87;
+}
+
+.home-evaluation-banner .evaluation-learn-more {
+    background: #123b5a;
+    color: #ffffff;
+    border: 1px solid #123b5a;
+    border-radius: 8px;
+}
+.home-evaluation-banner .evaluation-learn-more:hover {
+    background: #1d5877;
+    border-color: #1d5877;
+    color: #ffffff;
+}
+
+@media (max-width: 800px) {
+    .home-evaluation-banner .evaluation-cta-card {
+        padding: 50px 20px;
+    }
+}
+/* 平台模块在较窄屏幕下的分隔线 */
+@media (max-width: 900px) {
+    .home-tech-card:nth-child(2) {
+        border-right: none;
+    }
+}
+
+@media (max-width: 560px) {
+    .home-tech-card {
+        border-right: none;
+        border-bottom: 1px solid #e1edf2;
+    }
+
+    .home-tech-card:last-child {
+        border-bottom: none;
+    }
+}
+/* 首页新闻：简洁列表 */
+.home-news-section {
+    padding: 70px 0 90px;
+    background: #ffffff;
+}
+
+.home-news-inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 标题栏 */
+.home-news-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e2eaee;
+}
+
+.home-news-heading {
+    margin: 0;
+    color: #173452;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.home-news-heading small {
+    margin-left: 8px;
+    color: #9aabb6;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.home-news-all {
+    color: #287fa8;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.home-news-all:hover {
+    color: #075879;
+}
+
+/* 三条新闻 */
+.home-news-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 50px;
+    padding-top: 35px;
+}
+
+.home-news-item {
+    display: block;
+    color: #173452;
+    text-decoration: none;
+}
+
+.home-news-date {
+    display: block;
+    margin-bottom: 14px;
+    color: #9aa9b4;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.home-news-item h3 {
+    margin: 0;
+    color: #173452;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    transition: color 0.25s ease;
+}
+
+.home-news-item:first-child h3 {
+    font-size: 17px;
+}
+
+.home-news-item:hover h3,
+.home-news-item:focus-visible h3 {
+    color: #0789bd;
+}
+
+/* 较窄屏幕 */
+@media (max-width: 768px) {
+    .home-news-section {
+        padding: 50px 0 60px;
+    }
+
+    .home-news-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 26px;
+    }
+
+    .home-news-item:first-child h3 {
+        font-size: 15px;
+    }
 }
